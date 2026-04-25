@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.xlsx
+*.jpeg
+*.jpg
+*.png
+.DS_Store

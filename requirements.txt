@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+pydantic
+openai
+google-api-python-client
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+easyocr
+pandas
+python-multipart
